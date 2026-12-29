@@ -1,0 +1,10 @@
+{
+  "name": "wheeler-research-guide",
+  "displayName": "Wheeler Research Guide",
+  "version": "0.3.0",
+  "description": "Check claims against dated evidence from nine projects. Compare error rates, weigh alternative explanations and locate references for independent review.",
+  "author": {
+    "name": "Tarruck Wheeler"
+  },
+  "license": "MIT"
+}
