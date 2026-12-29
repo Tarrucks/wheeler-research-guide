@@ -6,5 +6,10 @@
   "author": {
     "name": "Tarruck Wheeler"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "homepage": "https://canairead.org/projects",
+  "repository": "https://github.com/Tarrucks/wheeler-research-guide",
+  "documentationUrl": "https://github.com/Tarrucks/wheeler-research-guide#readme",
+  "privacyPolicyUrl": "https://canairead.org/guide-privacy",
+  "supportUrl": "https://github.com/Tarrucks/wheeler-research-guide/issues"
 }
